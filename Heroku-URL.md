@@ -1,1 +1,1 @@
-https://dashboard.heroku.com/apps/blltn-brd/deploy/github
+https://blltn-brd.herokuapp.com/
