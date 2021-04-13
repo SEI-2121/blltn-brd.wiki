@@ -1,4 +1,4 @@
-## Colors + Fonts
+## Colors, Fonts, and Styling
 ### GoogleSlides presentation
 
 # For CSS Wireframe examples, hexcodes, and styling info, click below:
