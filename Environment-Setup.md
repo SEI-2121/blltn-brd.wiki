@@ -5,8 +5,9 @@ If you wish to contribute to this project please fork and clone this repository 
 ## Back-end
  - `cd` into the `back-end` folder and run the `pipenv install` command. This will set up a virtual environment and install all the necessary dependencies listed in the Pipfile.
 
- - Run `pipenv shell` from your CLI to enter your virtual environment and the run the following command ```python3 settings.sql``` to set up 
-   your psql database
+ - Exit your virtual environment with the ```exit``` command
+ - While still in the ```back-end``` folder run the following command to set up your database ```psql -f settings.sql```
+   (PostgresQL will return three lines to assure the file executed properly: ```CREATE DATABASE``` ```CREATE ROLE``` ```GRANT```)
 
  - Edit `back-end/blltn_brd/settings.py` so that the `DATABASES` dictionary looks as follows:
 
@@ -14,9 +15,9 @@ If you wish to contribute to this project please fork and clone this repository 
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': '<db_name>',
-        'USER': '<user_name>',
-        'PASSWORD': '<password>',
+        'NAME': 'blltn_brd',
+        'USER': 'blltn_brd_admin',
+        'PASSWORD': 'wakawaka',
         'HOST': 'localhost'
     }
 }
