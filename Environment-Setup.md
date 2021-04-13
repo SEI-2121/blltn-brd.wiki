@@ -8,8 +8,7 @@ If you wish to contribute to this project please fork and clone this repository 
  - Run `pipenv shell` from your CLI to enter your virtual environment and the run the following command ```python3 settings.sql``` to set up 
    your psql database
 
-
-Edit `back-end/blltn_brd/settings.py` so that the DATABASE dictionary looks as follows:
+ - Edit `back-end/blltn_brd/settings.py` so that the DATABASE dictionary looks as follows:
 
 ```
 DATABASES = {
