@@ -1,15 +1,15 @@
-# If you wish to contribute to this project please fork and clone this repository and set up your local environment as follows:
+# Environment Setup
 
-## For the Backend:
- - ```cd``` into the ```back-end``` folder
- - Run the ```pipenv install``` command from your CLI. This will set up a virtual environment and install all necessary dependencies listed in 
-   the ```Pipfile```.
+If you wish to contribute to this project please fork and clone this repository and set up your local environment as follows:
 
- - Run ```pipenv``` from your CLI to enter your virtual environment and the run the following command ```python3 settings.sql``` to set up 
+## Back-end
+ - `cd` into the `back-end` folder and run the `pipenv install` command. This will set up a virtual environment and install all the necessary dependencies listed in the Pipfile.
+
+ - Run `pipenv shell` from your CLI to enter your virtual environment and the run the following command ```python3 settings.sql``` to set up 
    your psql database
 
 
-Edit ```blltn-brd/back-end/blltn_brd/settings.py``` so that the DATABASE dictionary looks as follows:
+Edit `back-end/blltn_brd/settings.py` so that the DATABASE dictionary looks as follows:
 
 ```
 DATABASES = {
@@ -23,9 +23,8 @@ DATABASES = {
 }
 ```
 
-## For the Frontend:
+## Front-end
 
  - Install/verify you have NodeJs and NPM
- - ```cd``` into the ```front-end``` folder
- - Run ```npm install``` from your CLI to install all necessary dependencies listed in the ```package.json``` file.
+ - `cd` into the `front-end` folder and run `npm install` to install all necessary dependencies.
 
