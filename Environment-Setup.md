@@ -22,6 +22,51 @@ DATABASES = {
     }
 }
 ```
+- Create a '.env' file in the same folder as 'settings.py'
+
+- Edit .env so it looks like the following:
+
+```
+
+SECRET_KEY=<PUT YOUR SECRET KEY FROM SETTINGS.PY HERE>
+DATABASE_NAME=blltn_brd
+DATABASE_USER=blltn_brd_admin
+DATABASE_PASSWORD=wakawaka
+DATABASE_HOST=localhost
+DATABASE_PORT=5432
+
+```
+- While in the `blltn_brd` path run the following command to install django environ ```pipenv install django-environ```
+
+- Edit `back-end/blltn_brd/settings.py` with the following at the top:
+
+```
+
+import environ 
+
+env = environ.Env()
+
+environ.Env.read_env()
+
+```
+- Edit `back-end/blltn_brd/settings.py` so that the `DATABASES` dictionary looks as follows:
+
+```
+SECRET_KEY = env("SECRET_KEY")
+DATABASES = {
+    'default': {
+        'ENGINE': "django.db.backends.postgresql_psycopg2",
+        'NAME': env("DATABASE_NAME"),
+        'USER': env("DATABASE_USER"),
+        'PASSWORD': env("DATABASE_PASSWORD"),
+        'HOST': env("DATABASE_HOST"),
+        'PORT': env("DATABASE_PORT"),
+    }
+}
+
+```
+
+
 
 ## Front-end
 
