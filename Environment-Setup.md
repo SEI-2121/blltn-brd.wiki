@@ -71,5 +71,5 @@ DATABASES = {
 ## Front-end
 
  - Install/verify you have NodeJs and NPM
- - `cd` into the `front-end` folder and run `npm install` to install all necessary dependencies.
+ - `cd` into the `front-end/blltn-brd` folder and run `npm install` to install all necessary dependencies.
 
