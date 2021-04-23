@@ -34,7 +34,7 @@ DATABASE_USER=blltn_brd_admin
 DATABASE_PASSWORD=wakawaka
 DATABASE_HOST=localhost
 DATABASE_PORT=5432
-
+PY_ENV=development
 ```
 - While in the `blltn_brd` path run the following command to install django environ ```pipenv install django-environ```
 
