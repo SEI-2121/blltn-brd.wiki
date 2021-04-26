@@ -1,8 +1,7 @@
-create a super user
+1. create a super user by using the command:
+     `python manage.py createsuperuser`
 
-`python manage.py createsuperuser`
-
-login with the superuser credentials you just created on the aforementioned step at the path /login/
+2. login with the superuser credentials you just created on the aforementioned step at the path /login/
 
 you will then receive a token, store that token in local storage ie xxx=<the token>
 
