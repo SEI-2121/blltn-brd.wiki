@@ -3,11 +3,11 @@
 
 2. login with the superuser credentials you just created on the aforementioned step at the path /login/
 
-image::https://drive.google.com/file/d/1Ksx1F3hKqBskr9LJS1xI9HXTz00eYr0A/view?usp=sharing[login]
+image::https://github.com/SEI-2121/blltn-brd/blob/main/images/login.png[login]
 
 3. you will then receive a token, store that token in local storage ie xxx=<the token>
 
-image::https://drive.google.com/file/d/1pYwk6jfZcbDWAe4dDdOSvp8VZV7mIpnG/view?usp=sharing[token]
+image::https://github.com/SEI-2121/blltn-brd/blob/main/images/token.png[token]
 
 4. you will need to use that token to crud projects 
 
@@ -16,8 +16,8 @@ image::https://drive.google.com/file/d/1pYwk6jfZcbDWAe4dDdOSvp8VZV7mIpnG/view?us
 http POST http://127.0.0.1:8000/projects/ project_name="<name>" (follow suit for other fields) Authentication: Bearer <TOKEN>
 the token needs to be added to the requests
 
-image::https://drive.google.com/file/d/17NkNoLhOthwLvy85b8qBEPGcp0j9o6HM/view?usp=sharing[postman]
 
+image::https://github.com/SEI-2121/blltn-brd/blob/main/images/postname.png[token]
 
 
 
